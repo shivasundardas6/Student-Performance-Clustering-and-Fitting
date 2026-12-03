@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          writing score   R-squared:                       0.914
+Model:                            OLS   Adj. R-squared:                  0.914
+Method:                 Least Squares   F-statistic:                     8444.
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):               0.00
+Time:                        19:46:50   Log-Likelihood:                -2325.9
+No. Observations:                 800   AIC:                             4656.
+Df Residuals:                     798   BIC:                             4665.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+=================================================================================
+                    coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const            -0.8960      0.771     -1.162      0.245      -2.409       0.617
+reading score     0.9971      0.011     91.891      0.000       0.976       1.018
+==============================================================================
+Omnibus:                        3.318   Durbin-Watson:                   1.997
+Prob(Omnibus):                  0.190   Jarque-Bera (JB):                2.781
+Skew:                           0.036   Prob(JB):                        0.249
+Kurtosis:                       2.720   Cond. No.                         349.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
